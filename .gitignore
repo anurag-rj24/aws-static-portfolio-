@@ -1,0 +1,13 @@
+# OS generated files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor / IDE directories
+.vscode/
+.idea/
+
+# Environment / secrets (safety net)
+.env
+*.pem
+*.key
